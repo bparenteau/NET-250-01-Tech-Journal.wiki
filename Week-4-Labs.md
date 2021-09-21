@@ -13,3 +13,11 @@
 * The root bridge has the highest priority and/or has a MAC address matching that of the Root ID 
 ## How to display VLAN interface MAC addresses
 * `show int vlan[VLAN NUMBER]`
+
+# Lab 4-3
+## Command used to set a switch to be a root bridge
+* spanning-tree vlan 1 root primary
+## Command used to set a switch to be a secondary root bridge
+* spanning-tree vlan 1 root secondary
+## Command to set up PortFast on a switch
+* spanning-tree portfast
