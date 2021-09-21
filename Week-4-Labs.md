@@ -8,8 +8,8 @@
 
 # Lab 4-2
 ##Command(s) to display port STP status/state
-* `show spanning-tree detail`
+* `show spanning-tree detail` 
 ##How to identify root bridge
-* The root bridge has the highest priority and/or has a MAC address matching that of the Root ID
+* The root bridge has the highest priority and/or has a MAC address matching that of the Root ID 
 ##How to display VLAN interface MAC addresses
 * `show int vlan[VLAN NUMBER]`
