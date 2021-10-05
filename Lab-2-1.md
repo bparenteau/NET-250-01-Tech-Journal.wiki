@@ -11,6 +11,7 @@ How to set the Management IP of a switch
 * Switch(config)#interface Vlan1
 * Switch(config-if)#ip address 192.168.1.2 255.255.255.0
 * Switch(config-if)#ip default-gateway 192.168.1.1
+* Switch(config-if)#no shut
 * Note: Change these addresses to reflect the addresses you will actually be using
 
 How to save configurations from running to startup config
