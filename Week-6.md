@@ -7,5 +7,10 @@
 > * switch1(config)#
 * Once vlans are defined, the command "show vlan brief" will display the VLAN database
 ## How to configure a range of interfaces
+* (from config mode) interface range fastethernet 0/x-y
 ## How to configure access ports
+* switchport mode access
+* Then assign the proper VLAN id to those ports (e,g,): switchport access vlan 200
 ## How to configure trunk ports and allow all VLANs to access them
+* switchport mode trunk
+* switchport trunk allowed vlan all  (this will allow all defined vlans  on that switch over the trunk)
