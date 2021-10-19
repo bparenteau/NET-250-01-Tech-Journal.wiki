@@ -1,5 +1,5 @@
 ## How to set a password for 'enable' on a switch
-* enable password [password]
+* enable secret [password]
 ## How to set a username for remote switch logins
 * username [user] privilege 15 password 0 [password]
 ## How to enable SSH access on a switch
