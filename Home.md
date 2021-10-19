@@ -1,1 +1,3 @@
-Welcome to the NET-250-01-Tech-Journal wiki!
+| Lab Name | Page |
+| --------- | ----- |
+| lab 1 | lab 1 page |
