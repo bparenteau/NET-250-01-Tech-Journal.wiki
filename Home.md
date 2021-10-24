@@ -4,3 +4,5 @@
 | Lab 2-2 | [[Lab 2 2]] |
 | Lab 3-1 | [[Week 3]] |
 | Week 4 | [[Week 4 Labs]] |
+| Week 5 | [[Week 5]] |
+| Week 6 | [[Week 6]] |
