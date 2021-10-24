@@ -1,3 +1,3 @@
 | Lab Name | Page |
 | --------- | ----- |
-| lab 1 | lab 1 page |
+| lab 2-1 | [[Lab 2 1]] |
