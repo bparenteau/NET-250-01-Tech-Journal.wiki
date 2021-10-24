@@ -1,3 +1,6 @@
 | Lab Name | Page |
 | --------- | ----- |
-| lab 2-1 | [[Lab 2 1]] |
+| Lab 2-1 | [[Lab 2 1]] |
+| Lab 2-2 | [[Lab 2 2]] |
+| Lab 3-1 | [[Week 3]] |
+| Week 4 | [[Week 4 Labs]] |
