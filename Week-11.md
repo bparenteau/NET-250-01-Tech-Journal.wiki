@@ -3,7 +3,7 @@
 Use the command ` ip routing ` from global config. 
 
 ## How to create a virtual interface on a multilayer switch and assign it an IP address 
-(config)#interface vlan [vlan number] 
+(config)#interface vlan [vlan number]  
 (config-if)#ip address [host ip address] [subnet mask] 
 
 ## How to set a default route on a router 
