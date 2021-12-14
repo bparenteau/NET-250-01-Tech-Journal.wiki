@@ -11,11 +11,11 @@ Use the command ` ip routing ` from global config.
 
 # Lab 11-2 Catalyst Switch - DHCP and Routing
 ## How to create and configure a DHCP pool on a multilayer switch 
-(config)# ip dhcp pool [pool name] 
-(dhcp-config)# network [network address] [subnet mask] 
-(dhcp-config)# default-router [default router address] 
+(config)# ip dhcp pool [pool name]  
+(dhcp-config)# network [network address] [subnet mask]  
+(dhcp-config)# default-router [default router address]  
 (dhcp-config)# lease [days] [hours] 
 
 ## How to configure OSPF routing on a multilayer switch 
-(config)# router ospf [process number] 
+(config)# router ospf [process number]  
 (config-router)# network [network address] [WILDCARD mask] area 0
