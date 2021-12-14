@@ -12,4 +12,8 @@ Once you have completed your ACL, enter the configuration mode for an interface 
 
 # Lab 13-2 DHCP Snooping
 ## How to configure DHCP snooping on a switch
+Turn on DHCP snooping with "(config)# ip dhcp snooping".  
+Enable snooping on specific VLANs with "(config)# ip dhcp snooping vlan [vlan number]".  
+Set the interface facing the DHCP server as trusted with "(config-if)# ip dhcp snooping trust".
 ## How to set the DHCP snooping rate limits on a switch
+On the port you want to limit, enter "(config-if)# ip dhcp snooping limit rate [# of packets per second]"
